@@ -1,5 +1,7 @@
 # Java Selenium: Master Web Test Automation
 
+**Updated to Selenium 4.52 and Java 27**
+
 [![Build Status](https://github.com/darbyluv2code/java-selenium/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/java-selenium/actions/workflows/build.yml)
 
 Source code for the course: [Java Selenium: Master Web Test Automation](https://www.luv2code.com/java-selenium-github)
